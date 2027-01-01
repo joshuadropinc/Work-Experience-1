@@ -13,7 +13,7 @@
 <body>
   <header class="site-header site-header--home">
     <div class="container">
-      <a class="logo" href="index.html"><span class="logo-mark"></span>Calico Media</a>
+      <a class="logo" href="index.html"><span class="logo-mark"></span><span class="logo-text">Calico Media</span></a>
       <nav aria-label="Main">
         <ul class="nav-links">
           <li><a href="#playbook">Growth playbook</a></li>
@@ -21,9 +21,28 @@
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a class="btn" href="contact.html">Book a demo</a></li>
+          <li><a class="btn contact" href="contact.html">Book a demo</a></li>
         </ul>
       </nav>
+      <button class="nav__toggle" type="button"
+        aria-controls="mobile-nav" aria-expanded="false">
+        ☰
+      </button>
+
+      <dialog class="mobile-nav" id="mobile-nav">
+        <button class="nav-close btn btn--ghost" type="button">Close</button>
+        <nav aria-label="Mobile">
+          <ul class="nav-links">
+            <li><a href="#playbook">Growth playbook</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="btn contact" href="contact.html">Book a demo</a></li>
+          </ul>
+        </nav>
+      </dialog>
+
     </div>
   </header>
 
@@ -186,5 +205,6 @@
       </div>
     </div>
   </footer>
+  <script src="js/nav.js" defer></script>
 </body>
 </html>
